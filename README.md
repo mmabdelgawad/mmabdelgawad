@@ -34,13 +34,14 @@ final class Engineer
 
 - **[laravel/framework #37064](https://github.com/laravel/framework/pull/37064)**: merged into Laravel itself. It made `php artisan db` work with a `DATABASE_URL` setting.
 - **[virtualhost](https://github.com/mmabdelgawad/virtualhost)**: a small Bash script that creates, renames and deletes Apache and Nginx virtual hosts on Ubuntu.
+- **[Stack Overflow](https://stackoverflow.com/users/10110528/mmabdelgawad)**: my reputation and badges.
 
-<a href="https://stackoverflow.com/users/10110528/mmabdelgawad">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stackoverflow.vercel.app/?userID=10110528&amp;layout=compact&amp;theme=dark">
-    <img src="https://github-readme-stackoverflow.vercel.app/?userID=10110528&amp;layout=compact" alt="Mahmoud Abdelgawad on Stack Overflow">
-  </picture>
-</a>
+  <a href="https://stackoverflow.com/users/10110528/mmabdelgawad">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stackoverflow.vercel.app/?userID=10110528&amp;layout=compact&amp;theme=dark">
+      <img src="https://github-readme-stackoverflow.vercel.app/?userID=10110528&amp;layout=compact" alt="Mahmoud Abdelgawad on Stack Overflow">
+    </picture>
+  </a>
 
 ### Find me
 
