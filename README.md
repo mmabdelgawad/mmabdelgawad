@@ -34,10 +34,16 @@ final class Engineer
 
 - **[laravel/framework #37064](https://github.com/laravel/framework/pull/37064)**: merged into Laravel itself. It made `php artisan db` work with a `DATABASE_URL` setting.
 - **[virtualhost](https://github.com/mmabdelgawad/virtualhost)**: a small Bash script that creates, renames and deletes Apache and Nginx virtual hosts on Ubuntu.
-- **[Stack Overflow](https://stackoverflow.com/users/10110528/mmabdelgawad)**: 2,500+ reputation.
+
+<a href="https://stackoverflow.com/users/10110528/mmabdelgawad">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stackoverflow.vercel.app/?userID=10110528&amp;layout=compact&amp;theme=dark">
+    <img src="https://github-readme-stackoverflow.vercel.app/?userID=10110528&amp;layout=compact" alt="Mahmoud Abdelgawad on Stack Overflow">
+  </picture>
+</a>
 
 ### Find me
 
-[**mmabdelgawad.com**](https://mmabdelgawad.com) · [LinkedIn](https://www.linkedin.com/in/mmabdelgawad/) · [X](https://x.com/mmabdelgawad96) · [HackerRank](https://www.hackerrank.com/mmabdelgawad) · [Laravel certificate](https://verifier.certificationforlaravel.org/417c2565-a4ca-4795-af5f-dae8d4617378)
+[**mmabdelgawad.com**](https://mmabdelgawad.com) · [LinkedIn](https://www.linkedin.com/in/mmabdelgawad/) · [HackerRank](https://www.hackerrank.com/mmabdelgawad) · [Laravel certificate](https://verifier.certificationforlaravel.org/417c2565-a4ca-4795-af5f-dae8d4617378)
 
 Want to talk about backend engineering? [Send me a message](https://mmabdelgawad.com/#contact) or write to mmabdelgawad@outlook.com.
